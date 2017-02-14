@@ -1,4 +1,3 @@
-# React-handsontable installation guide
 1. [Basic installation](#basic-installation)
 2. [With Handsontable Community Edition](#handsontable-community-edition)
     * [Embedding scripts directly into HTML](#hot-ce-html)
