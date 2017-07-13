@@ -84,53 +84,15 @@ Refresh the page, and you should see a fully working table within React.
 ### Using Webpack and Babel
 First thing you'll need to do is to configure Webpack to work with React. There are plenty of great tutorials around, [you can use this one, for example](https://www.codementor.io/tamizhvendan/beginner-guide-setup-reactjs-environment-npm-babel-6-webpack-du107r9zr).
 
-When you're done doing that, open your app's `.jsx` file where you want to use the component and import `Handsontable`, all of its dependencies and `react-handsontable` along with `react` and `react-dom`:
+When you're done doing that, open your app's `.jsx` file where you want to use the component and import `HotTable` along with `react` and `react-dom`:
 
 ```js
 import React from 'react';
 import ReactDOM from 'react-dom';
-import moment from 'moment';
-import numbro from 'numbro';
-import pikaday from 'pikaday';
-import Zeroclipboard from 'zeroclipboard';
-import Handsontable from 'handsontable';
 import HotTable from 'react-handsontable';
-import 'handsontable/dist/handsontable.full.css';
 ```
-
-They should all be available after installing `react-handsontable` through npm.
 
 The parent component can look identical to [the one from the example above](#jsx-example).
-
-Now, in `webpack.config.js`, we'll need expose all of the Handsontable's dependencies to the global context:
-
-```js
-module : {
-    loaders : [
-      {
-        test: (/\.css$/), loader: "style-loader!css-loader"
-      },
-      {
-        test: require.resolve('numbro'),
-        loader: 'expose-loader?numbro'
-      },
-      {
-        test: require.resolve('moment'),
-        loader: 'expose-loader?moment'
-      },
-      {
-        test: require.resolve('pikaday'),
-        loader: 'expose-loader?Pikaday'
-      },
-      {
-        test: require.resolve('zeroclipboard'),
-        loader: 'expose-loader?ZeroClipboard'
-      }
-    ]
-  }
-```
-
-Of course, you'll need to have the `expose-loader` installed. Note, that we're also adding a css loader to handle importing the `.css` file from `.jsx`.
 
 When you're done with that, build a package with `webpack -d`, include the resulting bundle in your HTML page, and everything should be ready.
 
