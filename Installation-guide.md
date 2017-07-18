@@ -99,24 +99,8 @@ When you're done with that, build a package with `webpack -d`, include the resul
 <br>
 
 ## Handsontable Pro
-To make `react-handsontable` work with Handsontable Pro, recreate all the steps from the [Community Edition tutorial above](#handsontable-community-edition), along with these changes:
+To make `react-handsontable` work with Handsontable Pro, recreate all the steps from the [Community Edition tutorial above](#handsontable-community-edition), along with these change:
 
-* Handsontable Pro, when used with Webpack, needs to have one additional dependency added:
-```js
-import {Parser} from 'hot-formula-parser';
-```
-The `hot-formula-parser` needs to be exposed as well as the other dependencies. So extend your `webpack.config.js` configuration with:
-```js
-module : {
-    loaders : [
-      // ... all the loaders from HOT CE tutorial ...
-      {
-        test: require.resolve('hot-formula-parser/dist/formula-parser.js'),
-        loader: 'expose-loader?formulaParser'
-      }
-    ]
-  }
-```
 * The `react-handsontable` component expects Handsontable to be available as a `handsontable` package, which causes a problem, because the Pro version installs itself as `handsontable-pro`. To fix this problem, add this section to `webpack.config.js`:
 ```js
 module.exports = {
