@@ -1,3 +1,9 @@
+For the latest `@handsontable/react` and `@handsontable-pro/react` documentation, see [docs.handsontable.com](http://docs.handsontable.com/react).
+
+<details>
+  <summary>Expand to see the the installation instructions for <code>react-handsontable</code>, versions <code>0.3.1</code> and below.</summary>
+  <br/>
+
 1. [Basic installation](#basic-installation)
 2. [With Handsontable Community Edition](#handsontable-community-edition)
     * [Embedding scripts directly into HTML](#hot-ce-html)
@@ -116,3 +122,5 @@ module.exports = {
 where `'node_modules/handsontable-pro'` is the path to the location of `handsontable-pro`. If it's installed to a different directory than *node_modules*, please change it.
 
 <br> If you plan to only use it in the plain HTML way, no changes need to be made.
+</details>
+
