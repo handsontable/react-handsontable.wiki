@@ -1,1 +1,1 @@
-Welcome to the react-handsontable wiki!
+For the latest `@handsontable/react` and `@handsontable-pro/react` documentation, see [docs.handsontable.com](http://docs.handsontable.com/react).
